@@ -1,0 +1,13 @@
+{
+  "name": "CONATACOCH Admin",
+  "short_name": "Admin Flota",
+  "start_url": "/admin",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F4F6F5",
+  "theme_color": "#2EA843",
+  "icons": [
+    { "src": "/logo-conatacoch-inicio.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/logo-conatacoch-inicio.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

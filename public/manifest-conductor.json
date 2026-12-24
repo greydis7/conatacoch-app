@@ -1,0 +1,14 @@
+{
+  "name": "CONATACOCH Conductor",
+  "short_name": "Conductor",
+  "start_url": "/conductor",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2EA843",
+  "icons": [
+    { "src": "/logo-conatacoch-inicio.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/logo-conatacoch-inicio.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

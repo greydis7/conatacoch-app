@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CONATACOCH</title>
+    <script>
+      (function () {
+        const path = window.location.pathname.toLowerCase();
+        const manifestHref = path.includes("conductor")
+          ? "/manifest-conductor.json"
+          : path.includes("admin")
+          ? "/manifest-admin.json"
+          : "/manifest-pasajero.json";
+
+        const link = document.createElement("link");
+        link.rel = "manifest";
+        link.href = manifestHref;
+        document.head.appendChild(link);
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
